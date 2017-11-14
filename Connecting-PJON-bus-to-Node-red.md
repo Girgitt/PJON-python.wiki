@@ -23,7 +23,7 @@ to send payload to node 101 the JSON dict passed to redis should have sender_id 
 
 to send payload to node 201 the JSON dict passed to redis should have sender_id set to 200 and receiver id set to 201
 
-receive example:
+receive example (import it to Red-node through clipboard import function and check output in debug tab):
 
 ` 
 [{"id":"39377abc.60a896","type":"redis-in","z":"f10ed26b.b507e","server":"4cac76d7.110a38","command":"subscribe","name":"","topic":"pjon-python-redis","timeout":0,"x":217,"y":645,"wires":[["1b962c43.07d604"]]},{"id":"1b962c43.07d604","type":"debug","z":"f10ed26b.b507e","name":"","active":false,"console":"false","complete":"false","x":740,"y":637,"wires":[]},{"id":"4cac76d7.110a38","type":"redis-config","z":"","host":"localhost","port":"6379","dbase":"0","pass":""}]

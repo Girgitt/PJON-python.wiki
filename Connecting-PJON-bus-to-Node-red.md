@@ -1,3 +1,5 @@
+PJON-python can be used to receive and send messages to PJON-enabled devices from any program capable of talking to Redis pub/sub channel.
+
 This is a kind of hack but it works fine and gives some flexibility regarding the application layer. This example explains how to connect PJON serial devices to Node-Red. 
 
 Stack: 

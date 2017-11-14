@@ -22,3 +22,15 @@ Arduino(id=201) --<usb>-- proxy[PJON-python serial(id=200) <-> PJON-python redis
 to send payload to node 101 the JSON dict passed to redis should have sender_id set to 100 and receiver id set to 101
 
 to send payload to node 201 the JSON dict passed to redis should have sender_id set to 200 and receiver id set to 201
+
+receive example:
+
+` 
+[{"id":"39377abc.60a896","type":"redis-in","z":"f10ed26b.b507e","server":"4cac76d7.110a38","command":"subscribe","name":"","topic":"pjon-python-redis","timeout":0,"x":217,"y":645,"wires":[["1b962c43.07d604"]]},{"id":"1b962c43.07d604","type":"debug","z":"f10ed26b.b507e","name":"","active":false,"console":"false","complete":"false","x":740,"y":637,"wires":[]},{"id":"4cac76d7.110a38","type":"redis-config","z":"","host":"localhost","port":"6379","dbase":"0","pass":""}]
+`
+
+JSON message example: 
+
+`
+{ "sender_bus_id": [ 0, 0, 0, 0 ], "receiver_id": 100, "payload_length": 11, "sender_id": 101, "receiver_bus_id": [ 0, 0, 0, 0 ], "originator_uuid": "cfe01439-6ded-40bf-b246-694ba56a176e", "payload": "motion_in:0" }
+`
